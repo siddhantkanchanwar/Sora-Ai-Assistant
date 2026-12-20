@@ -1,0 +1,26 @@
+test|Hello, I'm Sora.|नमस्ते, मैं सोरा हूँ।
+demo|You can tell me who to call, and which sim to use.|आप मुझे बता सकते हैं कि किसे और किस सिम से कॉल करना है।
+ready|I'm listening.|मैं सुन रही हूँ।
+who|Who should I call?|किसे कॉल करूँ?
+who1|I've got sim one. Who should I call?|सिम एक से किसे कॉल करूँ?
+who2|I've got sim two. Who should I call?|सिम दो से किसे कॉल करूँ?
+which|Which sim? One, or two?|कौन सी सिम? एक या दो?
+unknown|I missed the name. Please say just the name.|नाम समझ नहीं आया। सिर्फ नाम बोलिए।
+ambiguous|I found more than one number. Please use a unique name.|एक से ज़्यादा नंबर मिले। पूरा नाम बोलिए।
+retry|I missed that. Please try again.|समझ नहीं आया। फिर से बोलिए।
+cancel|Cancelled.|कॉल रद्द कर दी।
+timeout|I didn't hear you. I've cancelled the request.|सुनाई नहीं दिया। कॉल रद्द कर दी।
+route|I can't verify that sim. Please check the sim settings.|सिम की पहचान नहीं हो सकी। सिम की सेटिंग जाँचें।
+changed|The contact or sim changed. I've cancelled the call.|नाम या सिम बदल गई है। कॉल रद्द कर दी।
+failed|Android blocked the call. Please check phone permissions.|कॉल नहीं हो सकी। फ़ोन की अनुमति जाँचें।
+noanswer|I couldn't verify that the call started. Please check your phone.|कॉल शुरू हुई या नहीं, कृपया फ़ोन पर जाँचें।
+practice|Practice complete. No call was made.|अभ्यास पूरा हुआ। कॉल नहीं की गई।
+ending|Number ending in|आखिरी चार अंक
+sim1|Using sim one.|सिम एक से।
+sim2|Using sim two.|सिम दो से।
+confirm|Say yes confirm, or cancel.|हाँ पक्का बोलें, या नहीं।
+busy|You're already on a call.|आप पहले से कॉल पर हैं।
+nothing|I couldn't find any contacts with phone numbers.|फ़ोन नंबर वाला कोई संपर्क नहीं मिला।
+nickname|Please set a short nickname for the contact.|कृपया एक छोटा नाम चुनें।
+mom|Mom.|मम्मी।
+dad|Dad.|पापा।
