@@ -1,0 +1,51 @@
+----------
+1. WARNING in /workspace/scratch/58c876684464/robo/PhoneTest.java (at line 97)
+	ShadowAudioRecord.setSource(new ShadowAudioRecord.AudioRecordSource(){
+    public int readInShortArray(short[] values,int off,int n,boolean blocked){
+     int count=Math.min(n,pcm.remaining());if(count==0)throw new AssertionError("Ran out "+Listener.status+" "+Listener.last);
+     pcm.get(values,off,count);ShadowSystemClock.advanceBy(Duration.ofMillis(count/16));return count;
+    }
+   });
+	                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method setSource(ShadowAudioRecord.AudioRecordSource) from the type ShadowAudioRecord is deprecated
+----------
+1 problem (1 warning)
+JUnit version 4.13.2
+..Android API 36 SIM1 Carrier 0 • ready SIM2 Carrier 1 • ready
+Test voice bytes 317834
+LOG (VoskAPI:ReadDataFiles():model.cc:213) Decoding params beam=10 max-active=3000 lattice-beam=2
+LOG (VoskAPI:ReadDataFiles():model.cc:216) Silence phones 1:2:3:4:5:6:7:8:9:10
+LOG (VoskAPI:RemoveOrphanNodes():nnet-nnet.cc:948) Removed 1 orphan nodes.
+LOG (VoskAPI:RemoveOrphanComponents():nnet-nnet.cc:847) Removing 2 orphan components.
+LOG (VoskAPI:Collapse():nnet-utils.cc:1488) Added 1 components, removed 2
+LOG (VoskAPI:ReadDataFiles():model.cc:248) Loading i-vector extractor from ../v03/assets/model/ivector/final.ie
+LOG (VoskAPI:ComputeDerivedVars():ivector-extractor.cc:183) Computing derived variables for iVector extractor
+LOG (VoskAPI:ComputeDerivedVars():ivector-extractor.cc:204) Done.
+LOG (VoskAPI:ReadDataFiles():model.cc:282) Loading HCL and G from ../v03/assets/model/graph/HCLr.fst ../v03/assets/model/graph/Gr.fst
+LOG (VoskAPI:ReadDataFiles():model.cc:308) Loading winfo ../v03/assets/model/graph/phones/word_boundary.int
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["[unk]", "hello so ra call", "hello sara call", "yes confirm", "no", "cancel", "from sim one", "on sim two", "on sim one", "from sim two", "using sim one", "using sim two", "with sim one", "with sim two", "mom", "call mom using sim one", "call mom on sim two"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 19 states and 51 arcs.
+Playback bytes 777008 result Mom • ending 0147 • SIM 2
+.Android API 36 SIM1 Carrier 0 • ready SIM2 Carrier 1 • ready
+Test voice bytes 380702
+LOG (VoskAPI:ReadDataFiles():model.cc:213) Decoding params beam=13 max-active=7000 lattice-beam=4
+LOG (VoskAPI:ReadDataFiles():model.cc:216) Silence phones 1:2:3:4:5:6:7:8:9:10
+LOG (VoskAPI:RemoveOrphanNodes():nnet-nnet.cc:948) Removed 0 orphan nodes.
+LOG (VoskAPI:RemoveOrphanComponents():nnet-nnet.cc:847) Removing 0 orphan components.
+LOG (VoskAPI:ReadDataFiles():model.cc:248) Loading i-vector extractor from ../v03/assets/hi/ivector/final.ie
+LOG (VoskAPI:ComputeDerivedVars():ivector-extractor.cc:183) Computing derived variables for iVector extractor
+LOG (VoskAPI:ComputeDerivedVars():ivector-extractor.cc:204) Done.
+LOG (VoskAPI:ReadDataFiles():model.cc:282) Loading HCL and G from ../v03/assets/hi/graph/HCLr.fst ../v03/assets/hi/graph/Gr.fst
+LOG (VoskAPI:ReadDataFiles():model.cc:308) Loading winfo ../v03/assets/hi/graph/phones/word_boundary.int
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["[unk]", "हेलो सोरा", "हैलो सो रा", "हेलो सारा", "हां पक्का", "नहीं", "रद्द", "मम्मी", "मम्मी को सिम एक से कॉल करो", "मम्मी को सिम दो से कॉल करो"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 20 states and 51 arcs.
+Playback bytes 718452 result मम्मी • ending 0147 • SIM 2
+.Android API 36 SIM1 Carrier 0 • ready SIM2 Carrier 1 • ready
+One simulated TelecomManager.placeCall invocation for tel:2025550147 on SIM 2
+
+Time: 21.268
+
+OK (4 tests)
+
