@@ -1,10 +1,25 @@
-# Sora 0.3 • Offline Android voice caller
+# Sora AI Assistant
 
-Personal, noncommercial prototype. The signed APK targets Android 15 and runs on Android 12+ ARM64 or x86-64 devices that support cellular calls. This version is signed with the same test certificate as 0.2. Keep at least 1 GB free for the APK, extracted assets and installation. No network permission, analytics or microphone recordings. Local nicknames are stored by contact data ID and number in the app's private preferences.
+**Offline voice calling for Android · English and Hindi · Dual SIM**
+
+Sora lets you choose a contact and a SIM by voice. It recognizes speech on your phone, reads back the contact’s name, the last four digits and the selected SIM, then waits for confirmation. Voice recognition works offline. Placing a call still requires cellular service.
+
+| Language | Try saying | Confirm | Cancel |
+| --- | --- | --- | --- |
+| English | “Hello Sora, call Mom using SIM two” | “Yes confirm” | “Cancel” |
+| हिन्दी | “हेलो सोरा मम्मी को सिम दो से कॉल करो” | “हाँ पक्का” | “नहीं” |
+
+> **Try practice mode first.** Leave **Allow real calls** off to test a command without dialing. Sora cancels after 15 seconds without confirmation. It cannot verify who is speaking, so keep real calls off during unattended use.
+
+## Requirements and privacy
+
+- **Device** — Android 12 or later, ARM64 or x86-64, cellular calling and at least 1 GB free for installation and extracted assets.
+- **Privacy** — No internet permission or analytics. Sora does not save microphone recordings. Contact nicknames stay in the app’s private preferences, keyed by contact data ID and number.
+- **Status** — Personal, noncommercial prototype. Version 0.3 targets Android 15 and uses the same test certificate as 0.2. Physical-device calling remains unverified.
 
 ## Start here
 
-1. Install the APK as an update. Pick English or Hindi and press **Test voice**. The prompt uses media volume. If you are connected to headphones, the audio may play there. The slider ranges from 75% to 110% of Sora's bundled pace. Set the slider before starting.
+1. Install the APK on a compatible device. Pick English or Hindi and press **Test voice**. The prompt uses media volume. If you are connected to headphones, the audio may play there. The slider ranges from 75% to 110% of Sora's bundled pace. Set the slider before starting.
 2. Press **Check both SIMs** and grant Phone access. The requested SIM must show a matching account. SIM numbers refer to Android's active logical slots. If a carrier is missing, check whether the slot is active in Settings. Sora won't guess a different SIM.
 3. Leave **Allow real calls** off for one test. Press **Start listening** and grant the requested permissions. Wait for the spoken ready prompt to finish. Say “Hello Sora, call Mom using SIM two” using a name in your contacts. Alternatively say “Hello Sora”, wait for the prompt and say “on SIM two”, then wait and say the name. The reverse order also works. In Hindi try “हेलो सोरा मम्मी को सिम दो से कॉल करो”.
 4. Wait for the name, last four digits and SIM to finish. You have 15 seconds to say “yes confirm” or “हाँ पक्का”. You can also use the on-screen button. Cancel with “cancel” or “नहीं”. Silence cancels the request. Practice mode never sends a call.
