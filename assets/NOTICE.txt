@@ -1,0 +1,9 @@
+Vosk Android 0.3.75 and Vosk small speech models en-in 0.4 and hi 0.22 by Alpha Cephei, https://alphacephei.com/vosk/ . JNA 5.18.1, https://github.com/java-native-access/jna . Distributed under the Apache License 2.0.
+
+Speech synthesis
+Sherpa-onnx 1.12.14 https://github.com/k2-fsa/sherpa-onnx (Apache 2.0)
+ONNX Runtime https://github.com/microsoft/onnxruntime (MIT)
+Kotlin stdlib 2.0.21 https://github.com/JetBrains/kotlin (Apache 2.0)
+eSpeak NG and its phoneme data https://github.com/espeak-ng/espeak-ng (GPL 3 or later)
+Cori medium English voice from LibriVox material compiled by Bryce Beattie, and Priyamvada medium Hindi voice trained by PravalX using AI4Bharat data. See voices/en.card and voices/hi.card.
+Personal noncommercial prototype. Hindi material credited under CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/ . Prompt audio synthesized and paced for Sora.
